@@ -1,0 +1,72 @@
+/* starter start */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.blog p {
+    text-align: justify;
+}
+
+/* starter ends */
+
+/* Header Start */
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .dropdown-toggle,
+.navbar .dropdown-item {
+    color: white !important;
+}
+
+.navbar .dropdown-menu {
+    background-color: #0B2B5B;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: #093166;
+}
+
+@media (min-width: 992px) {
+    .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+}
+
+
+/* Apply animation to navbar and footer links except dropdown-toggle */
+.navbar a:not(.dropdown-toggle),
+footer a {
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Apply animation only if not .no-underline-animation */
+.navbar a:not(.dropdown-toggle):not(.no-underline-animation)::after,
+footer a:not(.no-underline-animation)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+
+.navbar a:not(.dropdown-toggle):not(.no-underline-animation):hover::after,
+footer a:not(.no-underline-animation):hover::after {
+    width: 100%;
+}
+
+/* Header Ends */

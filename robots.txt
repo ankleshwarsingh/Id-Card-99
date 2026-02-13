@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /id-card-data/admin/
+Disallow: /id-card-data/user/
